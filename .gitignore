@@ -2,7 +2,7 @@ node_modules/
 site/
 .env*
 !.env.example
-config.js
+/config.js
 infoaboutme/
 portfolio-design-*.png
 preview-*.png
