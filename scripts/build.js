@@ -32,7 +32,7 @@ async function build() {
   const content = await publishedContent(config, bundled);
   const out = path.join(root, 'site');
   fs.mkdirSync(path.join(out, 'assets'), { recursive: true });
-  const files = ['admin.html', 'styles.css', 'admin.css', 'app.js', 'admin.js', 'content.json', 'favicon.svg'];
+  const files = ['admin.html', 'styles.css', 'admin.css', 'app.js', 'admin.js', 'content.json', 'favicon.svg', 'googleb9a839bb1710f504.html'];
   for (const file of files) fs.copyFileSync(path.join(root, file), path.join(out, file));
   const template = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   fs.writeFileSync(path.join(out, 'index.html'), renderIndex(template, content, canonical, process.env.GOOGLE_SITE_VERIFICATION || ''));

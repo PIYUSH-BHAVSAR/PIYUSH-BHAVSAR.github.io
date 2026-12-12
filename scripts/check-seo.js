@@ -9,6 +9,7 @@ const html = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
 const admin = fs.readFileSync(path.join(out, 'admin.html'), 'utf8');
 const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
 const robots = fs.readFileSync(path.join(out, 'robots.txt'), 'utf8');
+const verification = fs.readFileSync(path.join(out, 'googleb9a839bb1710f504.html'), 'utf8').trim();
 const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
 assert(canonical?.startsWith('https://'), 'Missing HTTPS canonical URL');
 assert(html.includes('<meta name="description"'), 'Missing search description');
@@ -26,6 +27,7 @@ assert(sitemap.includes(`<loc>${canonical}</loc>`), 'Sitemap canonical mismatch'
 assert(robots.includes(`Sitemap: ${canonical}sitemap.xml`), 'Robots sitemap mismatch');
 assert(admin.includes('name="robots" content="noindex,nofollow"'), 'Editor must remain noindex');
 assert(!fs.existsSync(path.join(out, '.env')), '.env must not be deployed');
+assert.equal(verification, 'google-site-verification: googleb9a839bb1710f504.html');
 const hostile = renderIndex(fs.readFileSync(path.join(root, 'index.html'), 'utf8'), {
   site: { name: '<img src=x onerror=alert(1)>', role: 'Engineer', headline: '<script>alert(1)</script>', github: 'javascript:alert(1)' },
   projects: [{ title: '<svg/onload=alert(1)>', published: true }]
