@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow"><title>Edit portfolio — Piyush Bhavsar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script src="config.js" defer></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script><script src="admin.js" defer></script>
+</head>
+<body>
+  <header><a href="index.html">← View portfolio</a><strong>Portfolio editor</strong><button id="signout" type="button" hidden>Sign out</button></header>
+  <main>
+    <div class="intro"><h1>Keep your work current.</h1><p>Edit the site’s copy, projects, experience, highlights, links, and images. Changes go live after you save.</p></div>
+    <p id="status" class="status" role="status"></p>
+    <section id="setup" class="panel" hidden><h2>Connect Supabase</h2><p>Add your project URL and publishable key to <code>config.js</code>, then run <code>supabase.sql</code> in your Supabase SQL editor. The public site can still show its bundled content until you connect it.</p></section>
+    <section id="login" class="panel" hidden><h2>Sign in</h2><form id="login-form"><label>Email<input id="login-email" type="email" autocomplete="username" required></label><label>Password<input id="login-password" type="password" autocomplete="current-password" required></label><button type="submit">Sign in</button></form></section>
+    <section id="editor" hidden><div class="toolbar"><span id="editor-note">Changes are not published until you save.</span><div><a href="index.html" target="_blank" rel="noopener">Open site ↗</a><button id="save" type="button">Save and publish</button></div></div><div id="editor-fields"></div><div class="toolbar bottom"><span>Saving updates the public portfolio immediately.</span><button id="save-bottom" type="button">Save and publish</button></div></section>
+  </main>
+</body>
+</html>

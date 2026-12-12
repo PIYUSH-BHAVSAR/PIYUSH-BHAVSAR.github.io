@@ -1,0 +1,94 @@
+{
+  "site": {
+    "name": "Piyush Bhavsar",
+    "role": "AI/ML Engineer",
+    "headline": "I build machine learning and AI systems people can use.",
+    "intro": "From model training and honest evaluation to APIs and deployment.",
+    "availability": "Open to AI/ML and backend internships",
+    "location": "Nashik, India",
+    "email": "piyushbhavsar1665@gmail.com",
+    "phone": "+91 99604 82082",
+    "github": "https://github.com/PIYUSH-BHAVSAR",
+    "linkedin": "https://www.linkedin.com/in/piyush-bhavsar",
+    "leetcode": "https://leetcode.com/u/piycodes/",
+    "orcid": "https://orcid.org/0009-0005-3501-1572",
+    "resume": "assets/Piyush_Bhavsar_Resume.pdf",
+    "portrait": "assets/piyush-real-photo-black-hoodie.webp",
+    "about": "I’m a final-year Information Technology student at SITRC, Nashik. I enjoy the whole path from defining a problem and evaluating a model honestly to making the result accessible through a useful product. My recent work spans document understanding, medical-image research, candidate ranking, and computer vision for traffic systems."
+  },
+  "highlights": [
+    { "label": "DPIIT AI Grand Challenge", "value": "Top 15 nationwide" },
+    { "label": "Research", "value": "Published in 2026" },
+    { "label": "GDG on Campus SITRC Chapter", "value": "700+ students mentored" }
+  ],
+  "projects": [
+    {
+      "id": "document-layout",
+      "title": "Multilingual document layout detection",
+      "category": "Computer vision · Document AI",
+      "summary": "Detects titles, text, tables, figures, and lists so multilingual documents can move into structured workflows.",
+      "contribution": "Trained a YOLOv8 layout model and built a FastAPI service with Docker deployment.",
+      "outcome": "Selected among the Top 15 teams nationwide in the DPIIT AI Grand Challenge.",
+      "stack": ["Python", "YOLOv8", "FastAPI", "Docker"],
+      "image": "",
+      "github": "https://github.com/PIYUSH-BHAVSAR/stage_1_ps05_DPIIT",
+      "demo": "",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "skin-cancer-research",
+      "title": "Skin cancer detection research",
+      "category": "Research · Explainable AI",
+      "summary": "A research prototype that studies skin lesion classification, clinical-feature fusion, explainability, and fairness across skin tones.",
+      "contribution": "Worked on an EfficientNet-B3 pipeline, clinical-feature fusion, Grad-CAM and SHAP explanations, and a fairness audit.",
+      "outcome": "Published in IJARSCT in October 2026. Research prototype; not for clinical use.",
+      "stack": ["PyTorch", "EfficientNet-B3", "Grad-CAM", "SHAP"],
+      "image": "",
+      "github": "",
+      "demo": "https://doi.org/10.48175/ijarsct-40323",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "candidate-ranking",
+      "title": "Candidate ranking pipeline",
+      "category": "Applied ML · Ranking",
+      "summary": "A pipeline for ranking a large candidate pool using semantic similarity, experience signals, and anomaly checks.",
+      "contribution": "Combined sentence embeddings with a weighted ranking model and rule-based plus statistical anomaly detection.",
+      "outcome": "Project-reported run: 100,000 profiles ranked to a top 100 in about 46 seconds on CPU.",
+      "stack": ["Python", "Sentence embeddings", "Scikit-learn"],
+      "image": "",
+      "github": "https://github.com/PIYUSH-BHAVSAR/redrob_ranking",
+      "demo": "",
+      "featured": true,
+      "published": true
+    },
+    {
+      "id": "traffic-management",
+      "title": "AI traffic management system",
+      "category": "Computer vision · Real-time systems",
+      "summary": "Uses vehicle and emergency-vehicle detection to help a traffic controller adjust signal timing.",
+      "contribution": "Built the detection and signal-control workflow with a Flask backend and Electron monitoring dashboard.",
+      "outcome": "Won 2nd Prize at the TechGuru Hackathon.",
+      "stack": ["YOLOv8", "OpenCV", "Flask", "Electron"],
+      "image": "",
+      "github": "https://github.com/PIYUSH-BHAVSAR/Traffic_management_system",
+      "demo": "",
+      "featured": false,
+      "published": true
+    }
+  ],
+  "experience": [
+    { "id": "naxonify", "role": "AI Engineer Intern", "organization": "Naxonify LLP", "period": "Dec 2026 – Present", "description": "Working on applied AI engineering with Python and LangGraph." },
+    { "id": "gdg", "role": "AI/ML Lead", "organization": "GDG on Campus SITRC", "period": "Sep 2025 – 2026", "description": "Mentored 700+ students and organized 5+ technical events." },
+    { "id": "infosys", "role": "AI/ML Intern", "organization": "Infosys Springboard", "period": "Aug – Nov 2025", "description": "Built a fraud-detection pipeline using CatBoost and Scikit-learn, served through FastAPI, Docker, and PostgreSQL." },
+    { "id": "upwizze", "role": "Freelance Developer", "organization": "UpWizze", "period": "Jun 2026 – Present", "description": "Building websites and backend systems for local businesses." }
+  ],
+  "publications": [{
+    "title": "AI-Powered Skin Cancer Detection with Dual-Phase Deep Learning, Clinical Fusion and Explainable AI",
+    "venue": "IJARSCT · October 2026",
+    "description": "Research on lesion classification, explainability, and fairness. The system is a research prototype, not a clinical diagnostic tool.",
+    "url": "https://doi.org/10.48175/ijarsct-40323"
+  }]
+}

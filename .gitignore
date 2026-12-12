@@ -1,0 +1,11 @@
+node_modules/
+site/
+.env*
+!.env.example
+config.js
+infoaboutme/
+portfolio-design-*.png
+preview-*.png
+assets/piyush-developer-cutout.png
+assets/piyush-developer-hoodie-cutout.png
+assets/piyush-black-hoodie-waist-up.png

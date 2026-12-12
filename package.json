@@ -1,0 +1,12 @@
+{
+  "name": "piyush-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "node scripts/generate-config.js && node dev-server.js",
+    "build": "node scripts/build.js",
+    "check:seo": "node scripts/check-seo.js"
+  },
+  "engines": { "node": ">=20" }
+}
